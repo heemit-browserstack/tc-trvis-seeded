@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RunSettings>
+  <TestRunParameters>
+    <Parameter name="platform" value="android" />
+    <Parameter name="appPath" value="bs://ec5b4c9e021898ae76977060601e4b61913ff827" />
+  </TestRunParameters>
+</RunSettings>
